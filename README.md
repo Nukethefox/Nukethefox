@@ -70,10 +70,14 @@ A collection of tools and apps designed to simplify workflows for live audio and
 
 ### 📊 GitHub Stats
 
-\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Nukethefox&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Nukethefox\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="160"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nukethefox&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nukethefox\&layout=compact\&theme=tokyonight\&hide_border=true)" height="160"/> \</div>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nukethefox&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nukethefox&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</div>
 
-\<div align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Nukethefox&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Nukethefox\&theme=tokyonight\&hide_border=true)"/> \</div>
-
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nukethefox&theme=tokyonight&hide_border=true" />
+</div>
 ---
 
 ### 🤝 Contributions & Collaboration
